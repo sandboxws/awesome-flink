@@ -1,4 +1,6 @@
-<img src="https://flink.apache.org/img/flink-header-logo.svg" alt="Apache Flink" width="300" align="right">
+<div style="position: relative; z-index: 9999; display: inline-block;" align="right">
+  <img src="https://flink.apache.org/img/flink-header-logo.svg" alt="Apache Flink" width="300">
+</div>
 
 # Awesome Flink [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
@@ -106,7 +108,7 @@ Connectors maintained by database vendors or independent developers.
 
 ### Monitoring & Observability
 
-- [Flink Reactor Console](https://github.com/sandboxws/flink-reactor-console) - Management console for monitoring and managing Flink Reactor pipelines.
+- [Flink Reactor Console](https://github.com/sandboxws/flink-reactor-console) - FlinkReactor Console — a real-time dashboard and GraphQL server for managing Apache Flink clusters.
 - [Flink Metrics System](https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/metrics/) - Built-in metrics system with reporters for Prometheus, Graphite, Datadog, and more.
 - [Flink Web UI](https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/debugging/application_profiling/) - Built-in dashboard for monitoring job status, backpressure, checkpoints, and task managers.
 - [Apache Flink Grafana Dashboard](https://grafana.com/grafana/dashboards/19812-apache-flink-dashboard/) - Community Grafana dashboard for Flink metrics visualization.
@@ -115,7 +117,7 @@ Connectors maintained by database vendors or independent developers.
 
 ### Tools & Frameworks
 
-- [Flink Reactor DSL](https://github.com/sandboxws/flink-reactor-dsl) - Compiles high-level DSL definitions to Flink SQL, bridging the gap between declarative pipelines and SQL execution.
+- [Flink Reactor DSL](https://github.com/sandboxws/flink-reactor-dsl) - Write streaming pipelines as TypeScript components. Compile to Flink SQL + Kubernetes CRDs.
 - [Flink SQL Gateway](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/table/sql-gateway/overview/) - REST service for submitting Flink SQL statements remotely over a standard API.
 - [Flink SQL Client](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/table/sqlclient/) - Interactive CLI for writing and executing Flink SQL queries against running clusters.
 
