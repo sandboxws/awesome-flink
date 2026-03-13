@@ -1,0 +1,35 @@
+# lychee link checker configuration
+# https://lychee.cli.rs/usage/config/
+
+# Exclude URLs that block automated checkers
+exclude = [
+  # LinkedIn returns 999 for bots
+  "https://www\\.linkedin\\.com/.*",
+  # Twitter/X rate-limits aggressively
+  "https://(www\\.)?twitter\\.com/.*",
+  "https://(www\\.)?x\\.com/.*",
+  # Slack workspace requires auth
+  "https://apache-flink\\.slack\\.com/.*",
+  # Meetup often blocks bots
+  "https://www\\.meetup\\.com/.*",
+]
+
+# Validate #anchor references point to real headings
+include_fragments = true
+
+# Accept standard success and redirect codes
+accept = [200, 201, 204, 301, 302, 307, 308]
+
+exclude_path = [
+  "node_modules",
+  ".git",
+]
+
+# Reduce bot-blocking
+header = ["User-Agent: Mozilla/5.0 (compatible; lychee-link-checker)"]
+
+timeout = 30
+max_retries = 3
+max_concurrency = 10
+cache = true
+max_cache_age = "1d"

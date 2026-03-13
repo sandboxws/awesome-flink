@@ -54,10 +54,10 @@ Apache Flink is an open-source unified stream and batch data processing framewor
 Connectors maintained under the Apache Flink project or Apache umbrella.
 
 - [Flink CDC](https://github.com/apache/flink-cdc) - Change Data Capture connectors for Flink, supporting MySQL, PostgreSQL, MongoDB, and more.
-- [Flink Kafka Connector](https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/datastream/kafka/) - Apache Kafka source and sink connector.
-- [Flink JDBC Connector](https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/table/jdbc/) - Connector for reading from and writing to JDBC-compatible databases.
-- [Flink Elasticsearch Connector](https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/datastream/elasticsearch/) - Connector for indexing data into Elasticsearch.
-- [Flink OpenSearch Connector](https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/table/opensearch/) - Connector for indexing data into OpenSearch clusters.
+- [Flink Kafka Connector](https://github.com/apache/flink-connector-kafka) - Apache Kafka source and sink connector.
+- [Flink JDBC Connector](https://github.com/apache/flink-connector-jdbc) - Connector for reading from and writing to JDBC-compatible databases.
+- [Flink Elasticsearch Connector](https://github.com/apache/flink-connector-elasticsearch) - Connector for indexing data into Elasticsearch.
+- [Flink OpenSearch Connector](https://github.com/apache/flink-connector-opensearch) - Connector for indexing data into OpenSearch clusters.
 - [Flink AWS Connectors](https://github.com/apache/flink-connector-aws) - Connectors for AWS services including Kinesis, DynamoDB, and Firehose.
 - [Flink GCP Connectors](https://github.com/google/flink-connector-gcp) - Connectors for Google Cloud Platform services, maintained by Google.
 - [Flink MongoDB Connector](https://github.com/apache/flink-connector-mongodb) - Official source and sink for MongoDB.
@@ -65,8 +65,8 @@ Connectors maintained under the Apache Flink project or Apache umbrella.
 - [Flink HBase Connector](https://github.com/apache/flink-connector-hbase) - Connector for Apache HBase.
 - [Flink RabbitMQ Connector](https://github.com/apache/flink-connector-rabbitmq) - Connector for RabbitMQ message broker.
 - [Flink Pulsar Connector](https://github.com/apache/flink-connector-pulsar) - Connector for Apache Pulsar.
-- [Apache Paimon](https://paimon.apache.org/) - Streaming data lake platform with native Flink integration for real-time analytics.
-- [Apache Iceberg Flink](https://iceberg.apache.org/docs/latest/flink/) - Apache Iceberg integration for Flink, enabling table format operations on data lakes.
+- [Apache Paimon](https://github.com/apache/paimon) - Streaming data lake platform with native Flink integration for real-time analytics.
+- [Apache Iceberg Flink](https://github.com/apache/iceberg) - Apache Iceberg integration for Flink, enabling table format operations on data lakes.
 
 ### Community Connectors
 
@@ -103,7 +103,6 @@ Connectors maintained by database vendors or independent developers.
 
 ### Testing & Quality
 
-- [Flink Spector](https://github.com/ottogroup/flink-spector) - Framework for unit testing Flink programs with a fluent assertion API.
 - [flink-testing](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/testing/) - Official testing utilities including MiniCluster, test harnesses, and test sources/sinks.
 
 ### Monitoring & Observability
@@ -111,7 +110,6 @@ Connectors maintained by database vendors or independent developers.
 - [Flink Reactor Console](https://github.com/sandboxws/flink-reactor-console) - FlinkReactor Console — a real-time dashboard and GraphQL server for managing Apache Flink clusters.
 - [Flink Metrics System](https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/metrics/) - Built-in metrics system with reporters for Prometheus, Graphite, Datadog, and more.
 - [Flink Web UI](https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/debugging/application_profiling/) - Built-in dashboard for monitoring job status, backpressure, checkpoints, and task managers.
-- [Apache Flink Grafana Dashboard](https://grafana.com/grafana/dashboards/19812-apache-flink-dashboard/) - Community Grafana dashboard for Flink metrics visualization.
 
 ## Flink SQL
 
@@ -133,10 +131,9 @@ Connectors maintained by database vendors or independent developers.
 - [Official Flink SQL Documentation](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/table/sql/overview/) - Comprehensive SQL reference covering DDL, DML, queries, and built-in functions.
 - [Flink SQL Cookbook](https://github.com/ververica/flink-sql-cookbook) - Collection of common Flink SQL recipes and patterns from Ververica.
 - [Getting Started with Flink SQL](https://nightlies.apache.org/flink/flink-docs-stable/docs/try-flink/table_api/) - Official hands-on tutorial for building your first Flink SQL application.
-- [Watermarks in Flink SQL](https://rmoff.net/2024/11/19/flink-sql-watermarks/) - Deep dive into understanding and configuring watermarks in Flink SQL.
-- [Joins and Changelogs in Flink SQL](https://rmoff.net/2024/12/03/flink-sql-joins-and-changelogs/) - Detailed exploration of join types and changelog semantics in Flink SQL.
-- [Writing to Apache Iceberg on S3](https://rmoff.net/2025/01/07/flink-sql-writing-to-apache-iceberg-on-s3/) - Step-by-step guide for using Flink SQL with Iceberg and S3 storage.
-- [Using Flink SQL with Confluent Cloud](https://rmoff.net/2024/09/18/getting-started-with-flink-sql-on-confluent-cloud/) - Getting started guide for running Flink SQL on Confluent's managed platform.
+- [Exploring Watermarks in Flink SQL](https://rmoff.net/2025/04/25/its-time-we-talked-about-time-exploring-watermarks-and-more-in-flink-sql/) - Deep dive into understanding and configuring watermarks in Flink SQL.
+- [Exploring Joins and Changelogs in Flink SQL](https://rmoff.net/2025/05/20/exploring-joins-and-changelogs-in-flink-sql/) - Detailed exploration of join types and changelog semantics in Flink SQL.
+- [Sending Data to Apache Iceberg with Flink](https://rmoff.net/2024/07/18/sending-data-to-apache-iceberg-from-apache-kafka-with-apache-flink/) - Guide for using Flink SQL to write to Apache Iceberg on S3-compatible storage.
 
 ### UDFs & Extensions
 
@@ -226,7 +223,7 @@ Released December 2025. The latest stable release, advancing AI integration and 
 ### Books
 
 - [Stream Processing with Apache Flink](https://www.oreilly.com/library/view/stream-processing-with/9781491974285/) - Fabian Hueske and Vasiliki Kalavri. Foundational guide to Flink's architecture and programming model.
-- [Learning Apache Flink](https://www.packtpub.com/product/learning-apache-flink/9781786466228) - Tanmay Deshpande. Practical introduction to building streaming applications with Flink.
+- [Learning Apache Flink](https://www.amazon.com/Learning-Apache-Flink-Tanmay-Deshpande/dp/1786466228) - Tanmay Deshpande. Practical introduction to building streaming applications with Flink.
 
 ### Courses & Tutorials
 
@@ -241,15 +238,15 @@ Released December 2025. The latest stable release, advancing AI integration and 
 
 ### Blogs
 
-- [Robin Moffatt (rmoff.net)](https://rmoff.net/) - In-depth Flink SQL tutorials covering watermarks, joins, changelogs, Iceberg integration, and Confluent Cloud.
+- [Robin Moffatt (rmoff.net)](https://rmoff.net/categories/apache-flink/) - In-depth Flink SQL tutorials covering watermarks, joins, changelogs, Iceberg integration, and CDC.
 - [Ververica Blog](https://www.ververica.com/blog) - Technical blog from the original Flink creators covering architecture, best practices, and ecosystem.
-- [Confluent Blog - Flink](https://www.confluent.io/blog/tag/flink/) - Articles on Kafka-Flink integration, managed Flink, and streaming architectures.
+- [Confluent - Apache Flink](https://www.confluent.io/product/flink/) - Confluent's Apache Flink product page with resources on managed Flink and streaming architectures.
 - [Flink Community Blog](https://flink.apache.org/posts/) - Official Apache Flink blog with release notes and community updates.
 
 ### Videos & Talks
 
 - [Flink Forward](https://www.flink-forward.org/) - Annual conference dedicated to Apache Flink with talks from 2015 to 2025.
-- [Flink Forward YouTube](https://www.youtube.com/c/FlinkForward) - Recorded talks and presentations from Flink Forward conferences.
+- [Flink Forward YouTube](https://www.youtube.com/@FlinkForward) - Recorded talks and presentations from Flink Forward conferences.
 - [Apache Flink YouTube](https://www.youtube.com/channel/UCY8_lgiZLZErZPF47a2hXMA) - Official Apache Flink YouTube channel with tutorials and community talks.
 
 ### Community
